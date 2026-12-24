@@ -22,3 +22,5 @@
 - [Лабораторная работа №16. Добавление аутентификации и авторизации в веб-приложение на основе ASP.NET Core](https://github.com/kondrashov-m/BackEnd-student/tree/lab16)
 - [Лабораторная работа №17. Изучение кеширования в веб-приложении на основе ASP.NET Core](https://github.com/kondrashov-m/BackEnd-student/tree/lab17)
 - [Лабораторная работа №18. Мониторинг веб-приложения на основе ASP.NET Core](https://github.com/kondrashov-m/BackEnd-student/tree/lab18)
+
+<div align="center"><img width="148" height="34" alt="logo" src="https://github.com/user-attachments/assets/1ecfceb6-0999-4955-b38c-b66cd067c2c3" /></div>
